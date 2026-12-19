@@ -9,7 +9,9 @@
 <p align="center">
 <a
 
-# 🤖BayBot Telegram
+<h2 align="center">
+    ──「 TELEGRAM BOT AI 」
+</h2>
 
 Personal Telegram AI Bot powered by Google Gemini.
 
