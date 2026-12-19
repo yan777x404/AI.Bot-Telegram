@@ -3,14 +3,14 @@
 </h2>
 
 <p align="center">
-  <img src="https://telegra.ph/file/7e57760915273932aab17.jpg">
+  <img src="https://graph.org/file/8987ff6799fbe86c3b0e4-c25b351f91c58d5b06.jpg">
 </p>
 
 <p align="center">
 <a
 
 <h2 align="center">
-    ──「 TELEGRAM BOT AI 」
+    「 TELEGRAM BOT AI 」
 </h2>
 
 Personal Telegram AI Bot powered by Google Gemini.
