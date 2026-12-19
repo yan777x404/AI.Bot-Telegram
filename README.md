@@ -4,17 +4,15 @@ Personal Telegram AI Bot powered by Google Gemini.
 
 1. Persiapan Termux
 
-Jalankan perintah berikut:
-
 pkg update && pkg upgrade -y
+
 pkg install nodejs-lts git -y
 
 2. Download Repository
 
 git clone https://github.com/yan777x404/AI.Bot-Telegram.git
-cd AI.Bot-Telegram
 
-Repository ini bersifat private. Pastikan sudah memiliki akses GitHub.
+cd AI.Bot-Telegram
 
 3. Install Dependencies
 
@@ -26,22 +24,20 @@ Buat file ".env":
 
 nano .env
 
-Isi dengan konfigurasi berikut:
+Masukkan konfigurasi:
 
 BOT_TOKEN=
 GEMINI_API_KEY=
 API_ID=
 API_HASH=
 
-Masukkan kredensial masing-masing pada bagian yang kosong.
+Isi masing-masing dengan kredensial milik sendiri.
 
-Simpan file dengan "CTRL + O", Enter, lalu "CTRL + X".
+Simpan dengan "CTRL + O", Enter, lalu "CTRL + X".
 
 Jangan membagikan atau mengunggah file ".env".
 
 5. Menjalankan BayBot
-
-Jalankan:
 
 node bot.js
 
@@ -51,27 +47,37 @@ BayBot siap dengan panel admin pribadi!
 
 6. Login Telegram (Opsional)
 
-Untuk menjalankan proses login Telegram melalui teleproto:
-
 node login.js
 
-Ikuti instruksi nomor telepon, kode login, dan verifikasi dua langkah.
+Ikuti instruksi login Telegram.
 
-Session disimpan secara lokal dalam file ".session". Jangan membagikan file tersebut.
+Session akan tersimpan secara lokal dalam file ".session". Jangan membagikan file tersebut.
 
 Catatan: login.js merupakan proses terpisah dan tidak diperlukan untuk menjalankan bot.js.
 
-7. Menjalankan Kembali
+7. Menjalankan Kembali BayBot
 
-Jika Termux ditutup atau proses bot berhenti:
+Jika Termux ditutup atau bot berhenti:
 
-cd ~/baybot
+cd ~/AI.Bot-Telegram
+
 node bot.js
 
-8. Struktur File
+8. Memperbarui Kode dari GitHub
 
-baybot/
-├── .env
+Jika ada pembaruan kode:
+
+cd ~/AI.Bot-Telegram
+
+git pull
+
+Kemudian:
+
+npm ci
+
+9. Struktur File
+
+AI.Bot-Telegram/
 ├── .gitignore
 ├── app.js
 ├── bot.js
