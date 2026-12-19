@@ -1,4 +1,4 @@
-# BayBot Telegram
+# 🤖BayBot Telegram
 
 Personal Telegram AI Bot powered by Google Gemini.
 
