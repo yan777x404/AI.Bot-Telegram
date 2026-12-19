@@ -1,3 +1,14 @@
+<h2 align="center">
+    ──「 BXY.AI ダ ROBOT 」──
+</h2>
+
+<p align="center">
+  <img src="https://telegra.ph/file/7e57760915273932aab17.jpg">
+</p>
+
+<p align="center">
+<a
+
 # 🤖BayBot Telegram
 
 Personal Telegram AI Bot powered by Google Gemini.
